@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Kilit Ekranı</string>
+    <string name="wallpaper_description">Ekran açılınca oynar, sonra durur.</string>
+
+    <string name="status_active">Kilit ekranında açık</string>
+    <string name="status_inactive">Kilit ekranında kapalı</string>
+    <string name="settings">Ayarlar</string>
+    <string name="add">Fotoğraf veya video ekle</string>
+    <string name="section_media">Senin eklediklerin</string>
+    <string name="section_patterns">Hazır desenler</string>
+    <string name="in_use">Kullanılıyor</string>
+    <string name="both_screens_hint">Ana ekranını telefonun kendi duvar kağıdı ayarından değiştirebilirsin. Kilit ekranın canlı kalır.</string>
+    <string name="change_home">Ana ekranı değiştir</string>
+
+    <string name="pattern_dots">Nokta</string>
+    <string name="pattern_glow">Işıma</string>
+    <string name="pattern_rings">Halka</string>
+    <string name="pattern_waves">Dalga</string>
+    <string name="pattern_orbit">Yörünge</string>
+    <string name="pattern_moon">Ay</string>
+    <string name="pattern_aurora">Kutup ışığı</string>
+    <string name="pattern_silk">İpek</string>
+    <string name="pattern_lava">Lav</string>
+    <string name="pattern_stars">Yıldız</string>
+    <string name="pattern_horizon">Ufuk</string>
+    <string name="pattern_rain">Yağmur</string>
+    <string name="pattern_pulse">Nabız</string>
+    <string name="pattern_spiral">Sarmal</string>
+    <string name="pattern_contour">Yükselti</string>
+    <string name="pattern_hive">Petek</string>
+    <string name="pattern_tiles">Karo</string>
+    <string name="pattern_equalizer">Ekolayzır</string>
+    <string name="pattern_radar">Radar</string>
+    <string name="pattern_web">Ağ</string>
+    <string name="pattern_beams">Işın</string>
+    <string name="pattern_morse">Mors</string>
+    <string name="pattern_moire">Hare</string>
+    <string name="kind_photo">Fotoğraf</string>
+    <string name="kind_video">Video</string>
+
+    <string name="back">Geri</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="delete">Sil</string>
+    <string name="delete_question">Bu duvar kağıdı silinsin mi?</string>
+    <string name="delete_detail">Galerindeki asıl dosya silinmez.</string>
+    <string name="apply">Kilit ekranına uygula</string>
+    <string name="applied">Kilit ekranı güncellendi</string>
+    <string name="replay">Yeniden oynat</string>
+
+    <string name="motion_still">Sabit</string>
+    <string name="motion_zoom">Yakınlaşma</string>
+    <string name="motion_dots">Noktalar</string>
+    <string name="video_once">Bir kez oynat</string>
+    <string name="video_loop">Sürekli oynat</string>
+    <string name="video_loop_hint">Kilit ekranı açık kaldıkça oynar, daha çok pil harcar.</string>
+
+    <string name="edit_photo_hint">Sürükleyip yakınlaştırarak yerleştir</string>
+    <string name="edit_video_hint">Sürükleyip yakınlaştır, bölümü seç (en çok 10 saniye)</string>
+    <string name="trim_range">%1$s – %2$s</string>
+    <string name="trim_slider">Video bölümü</string>
+    <string name="save">Kaydet</string>
+    <string name="saving">Hazırlanıyor… %1$d%%</string>
+
+    <string name="first_apply_title">Sistem ekranı açılacak</string>
+    <string name="first_apply_body">“Duvar kağıdı olarak ayarla”ya bas ve “Ana ekran ve kilit ekranı”nı seç. Bunu yalnızca bir kez yapacaksın.\n\nSonra ana ekranını telefonun kendi duvar kağıdı ayarından değiştirebilirsin.</string>
+    <string name="continue_action">Devam</string>
+
+    <string name="accent">Vurgu rengi</string>
+    <string name="accent_red">Kırmızı</string>
+    <string name="accent_white">Beyaz</string>
+    <string name="accent_yellow">Sarı</string>
+    <string name="accent_blue">Mavi</string>
+    <string name="accent_green">Yeşil</string>
+    <string name="speed">Animasyon hızı</string>
+    <string name="speed_slow">Yavaş</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Hızlı</string>
+    <string name="quality">Akıcılık</string>
+    <string name="quality_saver">Tasarruf</string>
+    <string name="quality_balanced">Dengeli</string>
+    <string name="quality_high">Kalite</string>
+    <string name="quality_hint">24, 30 veya 60 kare. Videolar her zaman 30 karedir.</string>
+
+    <string name="error_open">Bu dosya açılamadı. Başka bir fotoğraf veya video dene.</string>
+    <string name="error_save">Dosya hazırlanamadı. Boş alanı kontrol edip yeniden dene.</string>
+    <string name="error_no_picker">Telefonun duvar kağıdı ekranı açılamadı.</string>
+</resources>
